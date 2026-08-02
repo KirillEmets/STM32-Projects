@@ -1,40 +1,43 @@
 # Build directories
 build/
 cmake-build-*/
+out/
 
 # CMake
 CMakeCache.txt
 CMakeFiles/
-compile_commands.json
+CMakeScripts/
 cmake_install.cmake
-CTestTestfile.cmake
-Testing/
+install_manifest.txt
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+CMakeUserPresets.json
 
-# Ninja / Make
-*.ninja
-.ninja_*
-Makefile
-
-# Object files
-*.o
-*.obj
-*.elf
-*.bin
-*.hex
-*.map
-*.list
-*.d
-*.su
-
-# IDE
-.idea/
-.vscode/
+# CLion / IntelliJ
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/usage.statistics.xml
 
 # macOS
 .DS_Store
 
+# Windows
+Thumbs.db
+
+# STM32CubeMX
+.mxproject
+
+# Debugger / Flash tools
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+
 # Logs
 *.log
-
-mx.scratch
-!.settings
